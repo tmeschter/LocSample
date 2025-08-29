@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "LocSample (fr-FR)": {
+      "commandName": "Project",
+      "commandLineArgs": "fr-FR"
+    },
+    "LocSample (ja)": {
+      "commandName": "Project",
+      "commandLineArgs": "ja"
+    }
+  }
+}

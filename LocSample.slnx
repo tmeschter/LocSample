@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AlphaLib/AlphaLib.csproj" />
+  <Project Path="BetaLib/BetaLib.csproj" />
+  <Project Path="LocSample/LocSample.csproj" />
+</Solution>
